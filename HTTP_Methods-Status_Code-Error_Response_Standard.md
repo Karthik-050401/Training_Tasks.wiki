@@ -113,7 +113,6 @@ The corresponding response is:
 <Error><Code>AccessDenied</Code><Message>Access Denied</Message></Error>
 ```
 
-
 ## Summary
 - HTTP Method is the action done on the resources 
 requested in the HTTP request.

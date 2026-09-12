@@ -15,13 +15,13 @@
 API (Application Programming Interface) is the mediator between two programming softwares.
 This way, both software doesn't have to worry about how the sent data will be used by the other software. API takes care of that. All they have to do is comply to the API rules.
 
-![alt text](API_image.png)
+![alt text](images/API_image.png)
 
 ## What is REST API?
 
 REST (Representational State Transfer) API is a common set of convention that allow two softwares to talk to each other over the internet.
 
-![Rest API Architecture. REST API architecture refers to the… | by Ritu  Shikha | Medium|313](REST_API_image.png)
+![Rest API Architecture. REST API architecture refers to the… | by Ritu  Shikha | Medium|313](images/REST_API_image.png)
 Mostly you request for a resource and you get a JSON file.
 There are 6 rules we need to follow to oblige to the REST API principles:
 
