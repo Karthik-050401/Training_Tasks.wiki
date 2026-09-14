@@ -93,4 +93,59 @@ We choose the desired code ourselves to fix the conflict.
 After fixing the conflict, we can commit without any problem.
 
 This is the whole log of sequence of actions happened:
+
 ![Full log](images/Screenshot%202026-09-11%20at%2016.43.03.png)
+
+## Implementation of Pull Requests and Code Review
+
+Pull requests is a feature of Github to ask permission from the owner of the repository to merge your modified code from their original code.  
+Say a coder has a repo on Github which is public. I can clone the code to my device locally, make changes like adding features or fixing bugs on a branch of the repo, then do pull requests, which then indicates the owner of the repo, where they can review the code changes (Code Review) and decide whether or not to incorporate the changes.
+
+I have a repo on Github called Pull_Request_Testing where it has a single file called main.py.  
+
+![Git Repo Page](images/Screenshot%202026-09-14%20at%2012.59.52.png)
+It has a very simple code:
+```python3
+print("This is a blank code")
+```
+
+Now lets add a simple functionality. To first bring the github repo to my local device, I have to clone it.
+The command is "git clone [URL_Name]".
+
+![git clone command](images/Screenshot%202026-09-14%20at%2013.03.33.png)
+
+We now have the repo on our local device. Now I create a new branch called "new_feature" to make my changes onto it. Then I switched to it.
+
+![git branch](images/Screenshot%202026-09-14%20at%2013.12.12.png)
+
+Now I make a change so the main.py now looks like this:
+```python
+def new_feature():
+    print("This is the new feature")
+print("This is a blank code")
+```
+
+I have made the changes I wanted. I staged the changes and commited it. 
+
+I now want to push this branch to the repo using: 
+
+![git push command](images/Screenshot%202026-09-14%20at%2013.18.46.png)
+
+Now the push is done. When I go back to my github repo, I find this:
+![github pull request notif](images/Screenshot%202026-09-14%20at%2013.22.20.png)
+
+When I click "compare & pull request", I see the changes in my code like this:
+
+![git repo changes](images/Screenshot%202026-09-14%20at%2013.26.08.png)
+
+After reviewing the changes, I can hit "Create Pull Request".
+
+Then we are indicated whether we had code conflicts or not. Finally we are allowed to merge the pull request.
+
+![merge pull request notif](images/Screenshot%202026-09-14%20at%2013.28.33.png)
+
+After pull request is merged, the final code looks like this:
+
+![final code](images/Screenshot%202026-09-14%20at%2013.30.59.png)
+
+Successfully implemented pull requests and code review!
