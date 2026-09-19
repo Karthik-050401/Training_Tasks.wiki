@@ -60,3 +60,11 @@ The following is the protocol followed by OAuth to produce authorisation to the 
 
 This is how OAuth is implemented.
 
+## Amazon Cognito
+Amazon Cognito, a service provided by Amazon, an identity platform for mobile and web apps.  
+It’s a user directory, an authentication server, and an authorization service for OAuth 2.0 access tokens and AWS credentials.  
+With Amazon Cognito, you can authenticate and authorize users from the built-in user directory, from your enterprise directory, and from consumer identity providers like Google and Facebook.
+
+## User Pools
+User pools is a built-in user directory that manages user registration, user data and sign-ins. 
+It issues JWTs as authentication tokens upon successful authentication. 
