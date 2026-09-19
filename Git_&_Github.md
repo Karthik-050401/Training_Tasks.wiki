@@ -132,6 +132,7 @@ I now want to push this branch to the repo using:
 ![git push command](images/Screenshot%202026-09-14%20at%2013.18.46.png)
 
 Now the push is done. When I go back to my github repo, I find this:
+
 ![github pull request notif](images/Screenshot%202026-09-14%20at%2013.22.20.png)
 
 When I click "compare & pull request", I see the changes in my code like this:
