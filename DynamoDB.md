@@ -1,5 +1,5 @@
 # DynamoDB
-Before talking about DynamoDB, we should talk about relational database, SQl and NoSQL.
+Before talking about DynamoDB, we should talk about relational database, SQL and NoSQL.
 
 ### Relational database
 A database is an organized collection of structured information or data stored electronically in a computer system.  
@@ -40,8 +40,8 @@ Example:
 ```python
 {
     "user_id": "123",
-    "name": "Alice",
-    "age": 25,
+    "name": "Gambhir",
+    "age": 18,
     "orders": [
         {
             "product": "Keyboard",
@@ -77,7 +77,7 @@ A document model might looks like:
 ## Partition Keys
 A partition key in DynamoDB is the attribute DynamoDB uses to identify an item and determine where that item is stored internally.
 
-The reason why its called "partition keys" is because dynamoDB distributes data across multiple partitions.
+The reason why its called **"partition keys"** is because dynamoDB distributes data across multiple partitions.
 
 DynamoDB generally hashes them while storing.
 

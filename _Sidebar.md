@@ -6,3 +6,6 @@
 5. [Git & Github](Git_&_Github.md)
 6. [Session vs Token Authentication](Session_vs_Token_Authentication.md)
 7. [JWT & OAuth 2.0](JWT_OAuth.md)
+8. [Fast API](FastAPI.md)
+9. [Flask API](Flask.md)
+10. 
